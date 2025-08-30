@@ -1,0 +1,45 @@
+/* - 404 Page - Start
+================================================== */
+.not-found-text-wrapper h1, .not-found-text-wrapper h2, .not-found-text-wrapper h3, .not-found-text-wrapper h4, .not-found-text-wrapper h5, .not-found-text-wrapper h6 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    margin-top: 0;
+}
+.not-found-text-wrapper p {
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+.error-page-button {
+    margin-top: 35px;
+}
+.error-page-button .thm-btn {
+    color: #060606;
+}
+.error-page-button .thm-btn:before {
+    border-color: #060606;
+}
+.text-404 h2 {
+    font-size: 140px;
+    line-height: 1;
+    margin-bottom: 28px;
+}
+.error-page__content h2 {
+    font-size: 50px;
+    margin-bottom: 23px;
+    letter-spacing: -1px; 
+}
+.error-page__content p {
+	font-size: 18px;
+	font-weight: 500;
+}
+@media (max-width: 991px) {
+    .error-page__content h2 {
+        font-size: 40px; } }
+@media (max-width: 767px) {
+    .error-page__content h2 {
+        font-size: 30px; } .text-404 h2 {
+			font-size: 80px;
+		} }
+/* - 404 Page - End
+================================================== */
+

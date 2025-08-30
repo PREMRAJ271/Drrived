@@ -1,0 +1,19 @@
+/* 2.03 - Template Gapping or Spacing - Start
+================================================== */
+.section_space {
+	padding-top: 120px;
+	padding-bottom: 120px;
+
+	@media (max-width: 1024px) {
+		padding-top: 90px;
+		padding-bottom: 90px;
+	  }
+	
+	  @media (max-width: 768px) {
+		padding-top: 60px;
+		padding-bottom: 60px;
+	  }
+}
+
+/* 2.03 - Template Gapping or Spacing - End
+================================================== */
